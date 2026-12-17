@@ -16,6 +16,7 @@ A structured collection of Data Structures and Algorithms solutions written in *
 ├── 01-arrays-and-strings/
 ├── 02-binary-search/
 ├── 03-sorting-and-hashing/
+│   └── merge_sort.cpp
 ├── 04-recursion-and-backtracking/
 ├── 05-linked-list/
 ├── 06-stacks-and-queues/
