@@ -20,6 +20,7 @@ A structured collection of Data Structures and Algorithms solutions written in *
 │   └── mergesort.cpp
 |    └── quicksort.cpp
 ├── 04-recursion-and-backtracking/
+          └──subsequence.cpp
 ├── 05-linked-list/
 ├── 06-stacks-and-queues/
 ├── 07-trees-and-bst/
