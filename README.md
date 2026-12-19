@@ -15,6 +15,7 @@ A structured collection of Data Structures and Algorithms solutions written in *
 .
 ├── 01-arrays-and-strings/
 ├── 02-binary-search/
+|    └──binarysearch.cpp
 ├── 03-sorting-and-hashing/
 │   └── mergesort.cpp
 |    └── quicksort.cpp
